@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm bài thi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Gọi MathJax -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Nút quay lại trang chủ -->
+        <a href="index.html" class="back-btn">← Quay lại trang chủ</a>
+        
+        <h1 id="exam-title" style="text-align: center; color: #e74c3c;">Đang tải dữ liệu...</h1>
+        
+        <div id="quiz-container"></div>
+        <button class="btn-submit" onclick="submitQuiz()">Nộp bài thi</button>
+
+        <div id="result-box" style="display: none; margin-top: 20px;">
+            <h2>Kết quả</h2>
+            <p>Điểm của bạn: <strong id="score-display"></strong>/10</p>
+        </div>
+    </div>
+
+    <!-- Nạp dữ liệu và logic -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
